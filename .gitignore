@@ -1,3 +1,7 @@
 *.ipynb
 .venv/
 candidates/
+*.fasta
+
+A_C_fusion_lib*
+8gbs.cif
